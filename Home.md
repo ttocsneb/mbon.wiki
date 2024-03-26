@@ -7,8 +7,8 @@ between. Files can be written without truncating the file on each change.
 This document will discuss how the format is structured as well as how
 implementations should behave with the data. 
 
-* [File Structure](file-structure.md)
-* [Types](types.md)
-* [Behaviour](behaviour.md)
-* [Examples](examples.md)
+* [File Structure](File-Structure)
+* [Types](Data-types)
+* [Behaviour](Behaviour)
+* [Examples](Examples)
 
